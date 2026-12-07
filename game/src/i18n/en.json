@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "journey": "Journey",
+    "garden": "Garden",
+    "settings": "Settings",
+    "back": "Back"
+  },
+  "onboarding": {
+    "whichLang": "Which language should I teach you in?",
+    "nameQuestion": "What should people in the game call you?",
+    "namePlaceholder": "Your name",
+    "nameHint": "Optional. You can change it later in settings.",
+    "startWhere": "Where do you want to start?",
+    "fromZero": "From zero",
+    "fromZeroHint": "No Spanish needed. We start with ¡hola!",
+    "placement": "Take a placement test",
+    "comingLater": "Coming later",
+    "start": "Start my journey"
+  },
+  "map": {
+    "title": "Your journey",
+    "subtitle": "Each stop is one level, from A1 (beginner) to C2 (mastery). Finish a region to travel to the next.",
+    "enter": "Enter {{place}}",
+    "comingLater": "Coming later",
+    "streak": "{{count}}-day streak",
+    "unitsDone": "{{done}} of {{total}} units done",
+    "gardenDue": "{{count}} words need water",
+    "gardenNone": "No words to water",
+    "openGarden": "Open your garden",
+    "accent": "Accent",
+    "hoursNote": "Hours are rough estimates of guided study."
+  },
+  "region": {
+    "walkHint": "Walk with the arrow keys or WASD, or click where you want to go. Press Space at a door to go in. Click anything to hear its Spanish name.",
+    "units": "Units",
+    "unitN": "Unit {{n}}",
+    "locked": "Finish the unit before it to unlock",
+    "done": "Done",
+    "play": "Play",
+    "replay": "Play again",
+    "doorPrompt": "Press Space to go into {{name}}",
+    "lockedDoor": "Locked. Finish {{name}} first.",
+    "canvasLabel": "Town map of {{place}}"
+  },
+  "unit": {
+    "steps": {
+      "learn": "Learn",
+      "practice": "Practice",
+      "mission": "Mission",
+      "grow": "Grow"
+    },
+    "leave": "Leave unit",
+    "next": "Next",
+    "startPractice": "Start practice",
+    "check": "Check",
+    "continue": "Continue",
+    "correct": "¡Correcto!",
+    "wrong": "Not quite. The answer is:",
+    "comesBack": "This one will come back at the end.",
+    "tip": "Tip for you",
+    "examples": "Examples",
+    "words": "New words",
+    "chooseMeaning": "What does this mean?",
+    "listenPick": "Which one did you hear?",
+    "buildSentence": "Build this sentence in Spanish",
+    "fillBlank": "Fill in the blank",
+    "clear": "Clear",
+    "progress": "{{n}} of {{total}}",
+    "missionWith": "{{name}}, {{role}}",
+    "chooseReply": "Choose your reply",
+    "showTranslation": "Show translation",
+    "hideTranslation": "Hide translation",
+    "tryAgain": "Try another reply.",
+    "missionDone": "Mission complete!",
+    "firstTry": "{{n}} of {{total}} answered on the first try",
+    "finishMission": "Finish",
+    "complete": "Unit complete",
+    "planted": "{{count}} words added to your garden",
+    "backToTown": "Back to town",
+    "toGarden": "Go to the garden",
+    "notFound": "This unit doesn't exist."
+  },
+  "garden": {
+    "title": "Tu huerto",
+    "subtitle": "Each word is a plant. Water the thirsty ones by reviewing them, and they keep growing.",
+    "due": "{{count}} words need water today",
+    "noneDue": "Every plant has water. Come back tomorrow.",
+    "empty": "Your garden is empty. Finish a unit to plant your first words.",
+    "water": "Water them",
+    "showMeaning": "Show meaning",
+    "howWell": "How well did you remember it?",
+    "ratings": {
+      "again": "Forgot",
+      "hard": "Hard",
+      "good": "Got it",
+      "easy": "Easy"
+    },
+    "stages": {
+      "seed": "New",
+      "sprout": "Growing",
+      "tree": "Strong",
+      "thirsty": "Thirsty"
+    },
+    "remaining": "{{count}} left",
+    "sessionDone": "All watered. ¡Muy bien!",
+    "finish": "Back to the garden"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "I'm learning in",
+    "name": "Name",
+    "save": "Save",
+    "saved": "Saved",
+    "voice": "Spanish voice",
+    "voiceOk": "Using your browser's built-in Spanish voice.",
+    "voiceMissing": "No Spanish voice found in this browser, so listening exercises are skipped.",
+    "reset": "Erase all progress",
+    "resetConfirm": "Erase all progress and start over? This can't be undone."
+  },
+  "audio": {
+    "play": "Play the Spanish audio"
+  },
+  "errors": {
+    "load": "Your progress couldn't be loaded. Your browser may be blocking storage, for example in private browsing.",
+    "save": "Your progress couldn't be saved.",
+    "retry": "Try again"
+  }
+}

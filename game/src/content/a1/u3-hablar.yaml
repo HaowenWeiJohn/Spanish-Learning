@@ -1,0 +1,141 @@
+id: a1-u3
+region: a1
+order: 3
+place: school
+title: { es: "Hablar", en: "Speaking", zh: "说话" }
+
+learn:
+  - id: endings
+    title: { en: "Verbs change their endings", zh: "动词词尾会变" }
+    body:
+      en: "Hablar means “to speak”. Take off -ar to get the stem habl-, then add the ending for whoever is speaking. Most verbs that end in -ar work the same way, like estudiar (to study) and trabajar (to work)."
+      zh: "hablar 的意思是“说”。去掉 -ar 得到词干 habl-，再根据人称加上词尾。大多数以 -ar 结尾的动词都这样变，比如 estudiar（学习）和 trabajar（工作）。"
+    tip:
+      en: "English verbs barely change: I speak, she speaks. Spanish changes the ending for every person."
+      zh: "中文动词不变：我说、她说。西班牙语的动词词尾会随人称变化。"
+    examples:
+      - { es: "yo hablo", en: "I speak", zh: "我说" }
+      - { es: "tú hablas", en: "you speak", zh: "你说" }
+      - { es: "él / ella habla", en: "he / she speaks", zh: "他／她说" }
+      - { es: "nosotros hablamos", en: "we speak", zh: "我们说" }
+      - { es: "vosotros habláis", en: "you all speak (Spain)", zh: "你们说（西班牙用法）" }
+      - { es: "ellos / ellas hablan", en: "they speak", zh: "他们／她们说" }
+  - id: drop-pronoun
+    title: { en: "You can leave out “I”", zh: "主语可以省略" }
+    body:
+      en: "The ending already shows who is speaking, so Spanish usually drops the pronoun: Hablo español means “I speak Spanish”. Add yo only when you want to stress it."
+      zh: "词尾已经说明了是谁在说，所以西语通常省略主语：Hablo español 就是“我说西班牙语”。只有想强调时才加 yo。"
+    tip:
+      en: "In English a verb needs a subject. In Spanish the -o in hablo already means “I”."
+      zh: "中文口语也常省略主语，这一点西语和中文很像。hablo 的词尾 -o 就代表“我”。"
+    examples:
+      - { es: "Hablo español.", en: "I speak Spanish.", zh: "我说西班牙语。" }
+  - id: negation
+    title: { en: "Saying no", zh: "否定句" }
+    body:
+      en: "Put no right before the verb: No hablo chino means “I don't speak Chinese”. There's no extra word like “do”."
+      zh: "在动词前面加 no 就是否定：No hablo chino（我不说中文）。"
+    tip:
+      en: "Forget “don't” and “doesn't”. It's just no + verb."
+      zh: "和中文的“不”位置一样：不 + 动词 = no + 动词。"
+    examples:
+      - { es: "No hablo chino.", en: "I don't speak Chinese.", zh: "我不说中文。" }
+
+vocab:
+  - { id: hablar, es: "hablar", en: "to speak", zh: "说（话）" }
+  - { id: estudiar, es: "estudiar", en: "to study", zh: "学习" }
+  - { id: trabajar, es: "trabajar", en: "to work", zh: "工作" }
+  - { id: espanol, es: "español", en: "Spanish", zh: "西班牙语" }
+  - { id: ingles, es: "inglés", en: "English", zh: "英语" }
+  - { id: chino, es: "chino", en: "Chinese", zh: "中文" }
+  - { id: un-poco, es: "un poco", en: "a little", zh: "一点儿" }
+  - { id: tambien, es: "también", en: "also, too", zh: "也" }
+  - { id: y-tu, es: "¿y tú?", en: "and you?", zh: "你呢？" }
+  - { id: muy-bien, es: "muy bien", en: "very good, very well", zh: "很好" }
+  - { id: la-escuela, es: "la escuela", en: "school", zh: "学校" }
+
+practice:
+  - { type: choose-meaning, vocab: hablar }
+  - type: fill-blank
+    before: "Nosotros"
+    after: "español."
+    answer: "hablamos"
+    options: ["hablo", "hablamos", "hablan"]
+    en: "We speak Spanish."
+    zh: "我们说西班牙语。"
+  - type: fill-blank
+    before: "Yo"
+    after: "inglés."
+    answer: "hablo"
+    options: ["hablo", "hablas", "habla"]
+    en: "I speak English."
+    zh: "我说英语。"
+  - { type: listen-pick, vocab: estudiar }
+  - type: fill-blank
+    before: "Tú"
+    after: "chino."
+    answer: "hablas"
+    options: ["habla", "hablas", "hablan"]
+    en: "You speak Chinese."
+    zh: "你说中文。"
+  - { type: choose-meaning, vocab: un-poco }
+  - type: build-sentence
+    es: "No hablo chino."
+    en: "I don't speak Chinese."
+    zh: "我不说中文。"
+    distractors: ["hablas", "sí"]
+  - type: fill-blank
+    before: "Ella"
+    after: "en un café."
+    answer: "trabaja"
+    options: ["trabajo", "trabaja", "trabajamos"]
+    en: "She works in a café."
+    zh: "她在一家咖啡馆工作。"
+  - { type: listen-pick, vocab: tambien }
+  - type: build-sentence
+    es: "Estudio español, ¿y tú?"
+    en: "I study Spanish. And you?"
+    zh: "我学西班牙语，你呢？"
+    distractors: ["estudias", "inglés"]
+  - { type: choose-meaning, vocab: y-tu }
+  - type: fill-blank
+    before: "Ellos"
+    after: "mucho."
+    answer: "estudian"
+    options: ["estudia", "estudiamos", "estudian"]
+    en: "They study a lot."
+    zh: "他们学习很用功。"
+
+mission:
+  title: { en: "A new classmate", zh: "新同学" }
+  npc: { name: "Mateo", role: { en: "a student at the language school", zh: "语言学校的学生" } }
+  scene: school
+  start: start
+  nodes:
+    start:
+      npc: { es: "¡Hola! Soy Mateo. ¿Estudias aquí?", en: "Hi! I'm Mateo. Do you study here?", zh: "你好！我是马特奥。你在这里上学吗？" }
+      replies:
+        - es: "Sí, estudias español."
+          feedback: { en: "Estudias means “you study”. Talk about yourself with estudio.", zh: "estudias 是“你学习”。说自己要用 estudio。" }
+        - { es: "Sí, estudio español.", next: speak }
+        - es: "Me llamo Mateo."
+          feedback: { en: "That's his name. He asked whether you study here.", zh: "那是他的名字。他在问你是不是在这里上学。" }
+        - { es: "No, trabajo en un café.", next: speak }
+    speak:
+      npc: { es: "¡Qué bien! ¿Hablas inglés?", en: "Great! Do you speak English?", zh: "太好了！你会说英语吗？" }
+      replies:
+        - { es: "Sí, hablo inglés.", next: chino }
+        - es: "Sí, hablas inglés."
+          feedback: { en: "Hablas means “you speak”. Answer about yourself with hablo.", zh: "hablas 是“你说”。回答自己的情况要用 hablo。" }
+        - { es: "Sí, un poco.", next: chino }
+        - { es: "No, no hablo inglés.", next: chino }
+    chino:
+      npc: { es: "Yo hablo un poco de chino. ¿Y tú?", en: "I speak a little Chinese. And you?", zh: "我会说一点儿中文。你呢？" }
+      replies:
+        - es: "No hablamos chino."
+          feedback: { en: "Hablamos means “we speak”. Use hablo for yourself.", zh: "hablamos 是“我们说”。说自己要用 hablo。" }
+        - { es: "Sí, hablo chino.", next: end }
+        - { es: "¡Yo también!", next: end }
+        - { es: "No, no hablo chino.", next: end }
+    end:
+      npc: { es: "¡Muy bien! Nos vemos en clase.", en: "Very good! See you in class.", zh: "很好！课上见。" }

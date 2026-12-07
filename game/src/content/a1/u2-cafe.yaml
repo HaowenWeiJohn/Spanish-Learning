@@ -1,0 +1,128 @@
+id: a1-u2
+region: a1
+order: 2
+place: cafe
+title: { es: "En el café", en: "At the café", zh: "在咖啡馆" }
+
+learn:
+  - id: gender
+    title: { en: "Every noun has a gender", zh: "名词有阴阳性" }
+    body:
+      en: "Spanish nouns are masculine or feminine. Masculine nouns take el (the) and un (a): el café, un té. Feminine nouns take la and una: la leche, una tostada. Many masculine nouns end in -o and many feminine ones in -a, but not all."
+      zh: "西语名词分阳性和阴性。阳性名词前用 el（定冠词）和 un（一个）：el café、un té。阴性名词前用 la 和 una：la leche、una tostada。很多阳性词以 -o 结尾，阴性词以 -a 结尾，但也有例外。"
+    tip:
+      en: "English has a single “the”. Learn every noun together with its el or la, as if they were one word."
+      zh: "中文没有冠词，也不分阴阳性。记单词时把 el 或 la 当成单词的一部分一起记。"
+    examples:
+      - { es: "un café y una tostada", en: "a coffee and a piece of toast", zh: "一杯咖啡和一片吐司" }
+  - id: agua
+    title: { en: "The odd one out: el agua", zh: "一个例外：el agua" }
+    body:
+      en: "Agua (water) is feminine, but it takes el because it starts with a stressed a sound: el agua. With an adjective it stays feminine: el agua fría."
+      zh: "agua（水）是阴性词，但因为以重读的 a 开头，所以用 el：el agua。加形容词时仍然用阴性形式：el agua fría（凉水）。"
+    tip:
+      en: "No need to learn the rule yet. Just remember el agua as a fixed pair."
+      zh: "现在不用记规则，把 el agua 当作固定搭配记住就好。"
+  - id: ordering
+    title: { en: "Ordering politely", zh: "礼貌地点餐" }
+    body:
+      en: "The simplest order is the thing you want plus por favor: Un café, por favor. You can also say quiero (I want): Quiero un té. To ask the price, say ¿Cuánto es? When you're ready to pay, ask for la cuenta."
+      zh: "最简单的点法是“想要的东西 + por favor”：Un café, por favor. 也可以说 quiero（我要）：Quiero un té. 问价格说 ¿Cuánto es?（多少钱？），结账时要 la cuenta（账单）。"
+    tip:
+      en: "Quiero can sound blunt to English ears, but with por favor it's perfectly polite in a Spanish café."
+      zh: "quiero 直译是“我想要”，加上 por favor 在西班牙的咖啡馆里完全礼貌。"
+    examples:
+      - { es: "Un café con leche, por favor.", en: "A coffee with milk, please.", zh: "请给我一杯牛奶咖啡。" }
+
+vocab:
+  - { id: el-cafe, es: "el café", en: "coffee", zh: "咖啡" }
+  - { id: la-leche, es: "la leche", en: "milk", zh: "牛奶" }
+  - { id: el-te, es: "el té", en: "tea", zh: "茶" }
+  - { id: el-agua, es: "el agua", en: "water", zh: "水" }
+  - { id: la-tostada, es: "la tostada", en: "toast", zh: "吐司" }
+  - { id: con, es: "con", en: "with", zh: "加；和……一起" }
+  - { id: quiero, es: "quiero", en: "I want", zh: "我要" }
+  - { id: la-cuenta, es: "la cuenta", en: "the bill", zh: "账单" }
+  - { id: cuanto-es, es: "¿cuánto es?", en: "how much is it?", zh: "多少钱？" }
+  - { id: algo-mas, es: "¿algo más?", en: "anything else?", zh: "还要别的吗？" }
+  - { id: aqui-tienes, es: "aquí tienes", en: "here you go", zh: "给你" }
+
+practice:
+  - { type: choose-meaning, vocab: el-cafe }
+  - { type: choose-meaning, vocab: la-leche }
+  - { type: listen-pick, vocab: el-agua }
+  - type: fill-blank
+    before: ""
+    after: "leche"
+    answer: "la"
+    options: ["el", "la"]
+    en: "the milk"
+    zh: "牛奶"
+  - type: fill-blank
+    before: ""
+    after: "café"
+    answer: "el"
+    options: ["el", "la"]
+    en: "the coffee"
+    zh: "咖啡"
+  - { type: choose-meaning, vocab: la-cuenta }
+  - type: build-sentence
+    es: "Un café con leche, por favor."
+    en: "A coffee with milk, please."
+    zh: "请给我一杯牛奶咖啡。"
+    distractors: ["la", "té"]
+  - { type: listen-pick, vocab: cuanto-es }
+  - type: fill-blank
+    before: "Quiero"
+    after: "tostada."
+    answer: "una"
+    options: ["un", "una"]
+    en: "I want a piece of toast."
+    zh: "我要一片吐司。"
+  - { type: choose-meaning, vocab: quiero }
+  - type: build-sentence
+    es: "Quiero un té, por favor."
+    en: "I'd like a tea, please."
+    zh: "请给我一杯茶。"
+    distractors: ["una", "agua"]
+  - { type: listen-pick, vocab: algo-mas }
+
+mission:
+  title: { en: "Your first coffee", zh: "你的第一杯咖啡" }
+  npc: { name: "Doña Carmen", role: { en: "owner of the café", zh: "咖啡馆老板" } }
+  scene: cafe
+  start: start
+  nodes:
+    start:
+      npc: { es: "¡Buenos días! ¿Qué te pongo?", en: "Good morning! What can I get you?", zh: "早上好！你要点什么？" }
+      replies:
+        - es: "La cuenta, por favor."
+          feedback: { en: "You haven't ordered yet. La cuenta is the bill.", zh: "你还没点东西呢。la cuenta 是账单。" }
+        - { es: "Un café con leche, por favor.", next: more }
+        - es: "Me llamo Carmen."
+          feedback: { en: "Carmen is her name. She asked what you'd like.", zh: "Carmen 是她的名字。她在问你要点什么。" }
+    more:
+      npc: { es: "Muy bien. ¿Algo más?", en: "Very good. Anything else?", zh: "好的。还要别的吗？" }
+      replies:
+        - { es: "Sí, una tostada, por favor.", next: served }
+        - es: "Sí, un tostada, por favor."
+          feedback: { en: "Tostada is feminine, so it's una tostada.", zh: "tostada 是阴性词，要说 una tostada。" }
+        - { es: "No, gracias.", next: served }
+    served:
+      npc: { es: "¡Marchando! … Aquí tienes.", en: "Coming right up! … Here you go.", zh: "马上就来！……给你。" }
+      replies:
+        - es: "Buenas noches."
+          feedback: { en: "It's still morning. Ask the price with ¿cuánto es?", zh: "现在还是上午。用 ¿cuánto es? 问价格。" }
+        - es: "¿Cómo te llamas?"
+          feedback: { en: "Friendly, but it's time to pay. Ask how much it is.", zh: "很友好，不过该付钱了。问问多少钱吧。" }
+        - { es: "Gracias. ¿Cuánto es?", next: pay }
+    pay:
+      npc: { es: "Son dos euros.", en: "That's two euros.", zh: "一共两欧元。" }
+      replies:
+        - { es: "Aquí tienes. ¡Gracias!", next: end }
+        - es: "Quiero dos euros."
+          feedback: { en: "That means “I want two euros”. When you hand over money, say aquí tienes.", zh: "这句是“我想要两欧元”。付钱时说 aquí tienes（给你）。" }
+        - es: "Un café, por favor."
+          feedback: { en: "You already have your coffee. Pay with aquí tienes.", zh: "你已经有咖啡了。用 aquí tienes 付钱吧。" }
+    end:
+      npc: { es: "¡Gracias a ti! ¡Hasta luego!", en: "Thank you! See you later!", zh: "也谢谢你！回头见！" }

@@ -1,0 +1,124 @@
+id: a1-u1
+region: a1
+order: 1
+place: plaza
+title: { es: "¡Hola!", en: "Hello!", zh: "你好！" }
+
+learn:
+  - id: greetings
+    title: { en: "Saying hello", zh: "打招呼" }
+    body:
+      en: "Hola works at any time of day. To sound warmer, add the time of day: buenos días in the morning, buenas tardes in the afternoon and early evening, buenas noches at night."
+      zh: "hola 任何时候都能用。想更热情一点，可以加上时间：上午说 buenos días，下午和傍晚说 buenas tardes，晚上说 buenas noches。"
+    tip:
+      en: "The h in hola is silent, so it sounds like “OH-lah”. Spanish never pronounces the letter h."
+      zh: "hola 里的 h 不发音，读作 “o-la”。西语的字母 h 永远不发音。"
+    examples:
+      - { es: "¡Hola, buenos días!", en: "Hi, good morning!", zh: "你好，早上好！" }
+      - { es: "Buenas noches, Lucía.", en: "Good night, Lucía.", zh: "晚安，露西亚。" }
+  - id: names
+    title: { en: "Introducing yourself", zh: "自我介绍" }
+    body:
+      en: "Me llamo… means “my name is…” (literally “I call myself”). To ask someone's name, say ¿Cómo te llamas? When you meet someone, say mucho gusto: nice to meet you."
+      zh: "Me llamo… 的意思是“我叫……”。问别人的名字说 ¿Cómo te llamas?（你叫什么名字？）。认识新朋友时说 mucho gusto（很高兴认识你）。"
+    tip:
+      en: "The ll in llamo sounds like the y in “yes”."
+      zh: "llamo 里的 ll 发音接近汉语拼音的 y，像“呀”的声母。"
+    examples:
+      - { es: "Me llamo Lucía. ¿Cómo te llamas?", en: "My name is Lucía. What's your name?", zh: "我叫露西亚。你叫什么名字？" }
+      - { es: "Mucho gusto.", en: "Nice to meet you.", zh: "很高兴认识你。" }
+  - id: punctuation
+    title: { en: "Upside-down marks", zh: "倒过来的标点" }
+    body:
+      en: "Spanish marks a question or an exclamation at both ends: ¿Cómo te llamas? ¡Hola! The upside-down mark at the start tells you how to read the sentence before you reach the end."
+      zh: "西语的问句和感叹句前后都有标点：¿Cómo te llamas? ¡Hola! 句首倒过来的符号提前告诉你这句话的语气。"
+    tip:
+      en: "English only marks the end of a sentence, so the opening ¿ and ¡ are easy to forget when you write."
+      zh: "中文只在句末加问号或感叹号，写西语时别忘了句首倒过来的 ¿ 和 ¡。"
+
+vocab:
+  - { id: hola, es: "hola", en: "hello", zh: "你好" }
+  - { id: buenos-dias, es: "buenos días", en: "good morning", zh: "早上好" }
+  - { id: buenas-tardes, es: "buenas tardes", en: "good afternoon", zh: "下午好" }
+  - { id: buenas-noches, es: "buenas noches", en: "good evening, good night", zh: "晚上好；晚安" }
+  - { id: adios, es: "adiós", en: "goodbye", zh: "再见" }
+  - { id: hasta-luego, es: "hasta luego", en: "see you later", zh: "回头见" }
+  - { id: me-llamo, es: "me llamo", en: "my name is", zh: "我叫" }
+  - { id: como-te-llamas, es: "¿cómo te llamas?", en: "what's your name?", zh: "你叫什么名字？" }
+  - { id: mucho-gusto, es: "mucho gusto", en: "nice to meet you", zh: "很高兴认识你" }
+  - { id: gracias, es: "gracias", en: "thank you", zh: "谢谢" }
+  - { id: por-favor, es: "por favor", en: "please", zh: "请" }
+
+practice:
+  - { type: choose-meaning, vocab: hola }
+  - { type: choose-meaning, vocab: buenos-dias }
+  - { type: listen-pick, vocab: adios }
+  - { type: choose-meaning, vocab: gracias }
+  - { type: listen-pick, vocab: buenas-noches }
+  - type: build-sentence
+    es: "Me llamo Lucía."
+    en: "My name is Lucía."
+    zh: "我叫露西亚。"
+    distractors: ["Te", "Adiós"]
+  - { type: choose-meaning, vocab: mucho-gusto }
+  - type: fill-blank
+    before: "¿Cómo te"
+    after: "?"
+    answer: "llamas"
+    options: ["llamas", "llamo", "gusto"]
+    en: "What's your name?"
+    zh: "你叫什么名字？"
+  - { type: listen-pick, vocab: hasta-luego }
+  - type: build-sentence
+    es: "Buenas tardes, ¿cómo te llamas?"
+    en: "Good afternoon, what's your name?"
+    zh: "下午好，你叫什么名字？"
+    distractors: ["noches"]
+  - { type: choose-meaning, vocab: por-favor }
+  - type: fill-blank
+    before: "Mucho"
+    after: "."
+    answer: "gusto"
+    options: ["gusto", "gracias", "luego"]
+    en: "Nice to meet you."
+    zh: "很高兴认识你。"
+
+mission:
+  title: { en: "Meet your neighbor", zh: "认识你的邻居" }
+  npc: { name: "Lucía", role: { en: "your new neighbor", zh: "你的新邻居" } }
+  scene: plaza
+  start: start
+  nodes:
+    start:
+      npc: { es: "¡Hola! Buenos días.", en: "Hi! Good morning.", zh: "你好！早上好。" }
+      replies:
+        - { es: "¡Hola, buenos días!", next: name }
+        - es: "Buenas noches."
+          feedback: { en: "It's morning here. Buenas noches is for the evening.", zh: "现在是上午，buenas noches 是晚上用的。" }
+        - es: "Gracias."
+          feedback: { en: "Gracias means thank you. Greet her back first.", zh: "gracias 是“谢谢”。先回应她的问候吧。" }
+    name:
+      npc: { es: "Soy Lucía, tu vecina. ¿Cómo te llamas?", en: "I'm Lucía, your neighbor. What's your name?", zh: "我是露西亚，你的邻居。你叫什么名字？" }
+      replies:
+        - es: "Te llamas Lucía."
+          feedback: { en: "That means “your name is Lucía”. Tell her your own name with me llamo.", zh: "这句是“你叫露西亚”。用 me llamo 说出你自己的名字。" }
+        - { es: "Me llamo {name}.", next: gusto }
+        - es: "Adiós."
+          feedback: { en: "Adiós means goodbye. She asked your name.", zh: "adiós 是“再见”。她在问你的名字。" }
+    gusto:
+      npc: { es: "¡Mucho gusto, {name}!", en: "Nice to meet you, {name}!", zh: "很高兴认识你，{name}！" }
+      replies:
+        - es: "Por favor."
+          feedback: { en: "Por favor means please. Say it back to her: mucho gusto.", zh: "por favor 是“请”。也回她一句 mucho gusto 吧。" }
+        - es: "Buenas tardes."
+          feedback: { en: "You've already said hello. Now tell her it's nice to meet her.", zh: "你们已经打过招呼了。现在说“很高兴认识你”。" }
+        - { es: "Mucho gusto, Lucía.", next: bye }
+    bye:
+      npc: { es: "Bueno, ¡hasta luego!", en: "Well, see you later!", zh: "好啦，回头见！" }
+      replies:
+        - { es: "¡Hasta luego!", next: end }
+        - es: "Me llamo Lucía."
+          feedback: { en: "That's her name, not yours. Say goodbye.", zh: "那是她的名字，不是你的。跟她道别吧。" }
+        - { es: "¡Adiós, Lucía!", next: end }
+    end:
+      npc: { es: "¡Te doy la bienvenida a Pueblo de Sol!", en: "Welcome to Pueblo de Sol!", zh: "欢迎来到 Pueblo de Sol（太阳镇）！" }

@@ -1,0 +1,37 @@
+# The journey: one region per CEFR level. Only A1 is playable in this version.
+- id: a1
+  place: "Pueblo de Sol"
+  open: true
+  can: { en: "Greet, order food, ask the way, talk about yourself.", zh: "打招呼、点餐、问路、介绍自己。" }
+  accent: { en: "Clear, slow standard Spanish", zh: "清晰、慢速的标准西语" }
+  hours: { en: "About 90 hours in", zh: "累计约 90 小时" }
+- id: a2
+  place: "Ciudad de México"
+  open: false
+  can: { en: "Shop, make plans, tell what happened yesterday.", zh: "购物、做计划、讲述昨天发生的事。" }
+  accent: { en: "Mexican Spanish", zh: "墨西哥口音" }
+  hours: { en: "About 200 hours in", zh: "累计约 200 小时" }
+- id: b1
+  place: "Buenos Aires"
+  open: false
+  can: { en: "Travel alone, solve problems, give your opinion.", zh: "独自旅行、解决问题、表达观点。" }
+  accent: { en: "Rioplatense: vos, and the “sh” in calle", zh: "拉普拉塔口音：用 vos，calle 里的 ll 读作 “sh”" }
+  hours: { en: "About 400 hours in", zh: "累计约 400 小时" }
+- id: b2
+  place: "Bogotá"
+  open: false
+  can: { en: "Work, argue a point, follow the news.", zh: "工作、辩论、看懂新闻。" }
+  accent: { en: "Colombian Spanish", zh: "哥伦比亚口音" }
+  hours: { en: "About 650 hours in", zh: "累计约 650 小时" }
+- id: c1
+  place: "Madrid"
+  open: false
+  can: { en: "Joke, persuade, keep up with fast native speech.", zh: "开玩笑、说服别人、跟上母语者的语速。" }
+  accent: { en: "Castilian: vosotros, and the “th” in gracias", zh: "卡斯蒂利亚口音：用 vosotros，gracias 里的 c 读作 “th”" }
+  hours: { en: "1,000+ hours in", zh: "累计 1000 小时以上" }
+- id: c2
+  place: "Salamanca"
+  open: false
+  can: { en: "Read literature, write essays, move between registers.", zh: "读文学、写论文、在不同语体间自如切换。" }
+  accent: { en: "All of them", zh: "所有口音" }
+  hours: { en: "Years in", zh: "数年" }
